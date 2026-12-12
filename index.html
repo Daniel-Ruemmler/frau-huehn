@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frau Hühn™ – Eine wichtige Angelegenheit</title>
+<style>
+:root {
+--bg:#f4f2ec;
+--paper:#fffefa;
+--ink:#24231f;
+--muted:#59564f;
+--gold:#96743e;
+--line:#c8c1b4;
+--dark:#22211e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif}
+.wrap{width:min(760px,calc(100% - 42px));margin:auto}
+.eyebrow{font:700 10px Arial;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(55px,11vw,100px);line-height:.92;letter-spacing:-5px;font-weight:400}
+h2{font-size:clamp(37px,7vw,61px);line-height:1.04;letter-spacing:-2px;font-weight:400}
+h3{font-size:25px;font-weight:400}
+p{font-size:16px;line-height:1.85}
+.gold{color:var(--gold)}
+.small{font:12px/1.7 Arial;color:var(--muted)}
+.section{padding:85px 0;border-top:1px solid var(--line)}
+.dark{background:var(--dark);color:#fffdf6}
+.dark .eyebrow{color:#d7b879}
+.dark .small{color:#d0c9bb}
+.dark .gold{color:#dfc184}
+.tag,.stamp{display:inline-block;padding:12px;border:1px solid var(--gold);font:10px Arial;letter-spacing:2px;text-transform:uppercase}
+.card{padding:24px;margin:17px 0;border:1px solid var(--line);background:var(--paper)}
+.dark .card{background:#302e29;border-color:#625c50}
+.number{font:11px Arial;color:var(--gold);letter-spacing:2px}
+.photo{width:100%;display:block;object-fit:cover;background:#ddd8cd;border:1px solid var(--line);margin:25px 0 8px}
+.portrait{aspect-ratio:4/5}
+.landscape{aspect-ratio:16/9}
+.video-box{background:#24231f;padding:24px;color:white;text-align:center}
+video{width:100%;max-height:430px;background:#111}
+.choice{display:block;width:100%;padding:19px;margin:9px 0;text-align:left;color:var(--ink);background:var(--paper);border:1px solid var(--line);cursor:pointer;font:14px/1.5 Arial}
+.choice:hover,.choice.selected{background:var(--dark);color:white}
+.goldbtn{display:block;width:100%;padding:18px;background:#92703a;color:white;border:0;cursor:pointer;font:700 11px Arial;letter-spacing:2px}
+#confirmation{background:#e5e0d4;padding:23px;margin-top:25px;color:#24231f}
+#confirmation[hidden],#celebration[hidden]{display:none}
+#confirmation label{display:flex;gap:12px;align-items:flex-start;font:14px/1.5 Arial}
+#confirmation input{width:18px;height:18px}
+#celebration{position:fixed;inset:0;z-index:100;background:#22211e;color:white;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;overflow:auto}
+#celebration h2{font-size:clamp(38px,9vw,70px)}
+.confetti{position:fixed;top:-20px;width:9px;height:14px;z-index:110;pointer-events:none;animation:fall 4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(900deg);opacity:0}}
+.divider{text-align:center;padding:30px;color:var(--gold);letter-spacing:8px}
+.dog{text-align:center;font-size:100px;margin:25px}
+@media(max-width:500px){.section{padding:65px 0}h1{letter-spacing:-3px}.card{padding:19px}}
+</style>
+</head>
+<body>
+
+<header class="wrap" style="padding-top:27px">
+<div style="display:flex;justify-content:space-between;font:10px Arial;letter-spacing:2px">
+<span>HÜHN™ / RELATIONS DEPARTMENT</span>
+<span class="gold">NEW YORK EDITION</span>
+</div>
+<div style="padding:95px 0 80px">
+<div class="eyebrow">Vertrauliche Angelegenheit · Personalabteilung</div>
+<h1>HALLO,<br>FRAU<br><span class="gold">HÜHN.</span></h1>
+<p style="font-size:19px">Wir hoffen, Sie genießen New York. Leider müssen wir Ihre Urlaubsruhe für eine Angelegenheit von höchster emotionaler und bürokratischer Dringlichkeit unterbrechen.</p>
+<p>Es geht um Ihr zukünftiges Liebesleben. Und möglicherweise um einen Hund.</p>
+<div class="tag">Aktenzeichen: HÜHN-2026-001</div>
+<p class="small" style="margin-top:50px">BITTE WEITER SCROLLEN. NICHT VOR DEM ENDE ABBRECHEN.</p>
+<div class="gold" style="font-size:38px">↓</div>
+</div>
+</header>
+
+<section class="dark">
+<div class="wrap section">
+<div class="eyebrow">01 / Die Ausgangslage</div>
+<h2>Ein Mann.<br>Eine Mission.<br><i>Wenig Würde.</i></h2>
+<p>Liebe Frau Hühn, während Sie gerade vermutlich durch New York spazieren, Gucci-Schaufenster begutachten oder versuchen, einen Kaffee für weniger als 14 Dollar zu finden, sitze ich hier.</p>
+<p style="font-size:30px">Und stelle mir eine einzige Frage: Was, wenn wir aus dieser ganzen Sache einfach etwas <span class="gold">Offizielles</span> machen?</p>
+
+<!-- BILD 1: DEIN BEWERBUNGSFOTO -->
+<img class="photo portrait" src="bilder/bewerbungsfoto.jpeg" alt="Bewerbungsfoto">
+<p class="small">Bewerbungsfoto · Lächeln möglicherweise irreführend.</p>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="eyebrow">02 / Audiovisuelle Beweisführung</div>
+<h2>Bitte starten Sie<br>die Präsentation.</h2>
+<p>Die Geschäftsleitung hat eine persönliche Videobotschaft vorbereitet. Das Anschauen ist verpflichtend. Das Lachen erwünscht.</p>
+<div class="video-box">
+<div class="eyebrow">PERSONAL MESSAGE · PLAYBACK</div>
+<video controls playsinline preload="metadata">
+<source src="video/frau-huehn.mp4" type="video/mp4">
+Dein Browser unterstützt dieses Video nicht.
+</video>
+<p class="small" style="color:#ddd">Eine persönliche Nachricht aus der Heimat. Direkt ins Herz. Oder zumindest aufs Handy.</p>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="eyebrow">03 / PRIVATE ARCHIVE</div>
+<h2>Paar.<br><i>Leider dokumentiert.</i></h2>
+<p>Die Beweislage ist eindeutig. Wir haben offenbar ziemlich viel Zeit miteinander verbracht. Und erstaunlicherweise sieht das meistens ziemlich gut aus.</p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div>
+<img class="photo portrait" src="bilder/paar-1.jpeg" alt="Unser erstes Foto">
+<p class="small">BEWEISSTÜCK 01 – Zwei Idioten.</p>
+</div>
+<div>
+<img class="photo portrait" src="bilder/paar-2.jpeg" alt="Wir zusammen">
+<p class="small">BEWEISSTÜCK 02 – Leider süß.</p>
+</div>
+<div style="grid-column:1/-1">
+<img class="photo landscape" src="bilder/paar-3.jpeg" alt="Unser gemeinsames Foto">
+<p class="small">BEWEISSTÜCK 03 – Die Geschäftsleitung.</p>
+</div>
+</div>
+</section>
+
+<section class="dark">
+<div class="wrap section">
+<div class="eyebrow">03 / Die Aktenlage</div>
+<h2>Wie konnte es so weit kommen?</h2>
+<p>Es begann alles ganz normal. Zwei Menschen. Ein bisschen Chaos. Ein paar fragwürdige Entscheidungen. Und irgendwann war da plötzlich dieser Mensch, bei dem man sich denkt:</p>
+<p style="font-size:32px">Ja gut. Den würde ich tatsächlich gerne öfter sehen.</p>
+
+<div class="card">
+<div class="number">BEWEISSTÜCK A</div>
+<h3>Die Schoko-Mango-Ecken</h3>
+<p>Ein Heiligtum. Ein Kulturgut. Ein Grundrecht. Wer diese Schoko-Mango-Stücke ohne vorherige Genehmigung anrührt, muss mit Konsequenzen rechnen. Niemals das letzte Stück essen. Niemals.</p>
+<div style="font-size:45px">🥭 🍫</div>
+</div>
+
+<div class="card">
+<div class="number">BEWEISSTÜCK B</div>
+<h3>Der Krieg gegen die Trauermücken</h3>
+<p>Andere Paare haben gemeinsame Feinde. Wir haben eine biologische Terrororganisation in Blumentöpfen.</p>
+<p>Die Trauermücke ist nicht willkommen. Sie ist nicht eingeladen. Sie bekommt keinen Mietvertrag. Und sie wird auch nicht Teil der Familie.</p>
+<div style="font-size:45px">🪴 🦟</div>
+<p class="small">OFFIZIELLE FEINDE: ALLE TRAUERMÜCKEN.</p>
+</div>
+
+<div class="card">
+<div class="number">BEWEISSTÜCK C</div>
+<h3>Fashion, Beauty & Happy Things</h3>
+<p>Ein Leben ohne schöne Outfits, Beauty-Produkte und kleine Glücksmomente ist möglich. Aber offensichtlich nicht erstrebenswert.</p>
+<p>Die Geschäftsleitung verpflichtet sich, gelegentlich Komplimente zu machen, beim Outfit-Check mitzuwirken und nicht zu fragen, warum man noch einen weiteren Lippenstift braucht.</p>
+<div style="font-size:42px">💄 👠 ✨</div>
+</div>
+
+<div class="card">
+<div class="number">BEWEISSTÜCK D</div>
+<h3>Die botanische Abteilung</h3>
+<p>Ein bisschen Grün, ein bisschen Entspannung und eine gewisse Vorliebe für botanische Angelegenheiten. Die Geschäftsleitung weist ausdrücklich darauf hin: Die Zimmerpflanzen sind trotzdem regelmäßig zu gießen.</p>
+<div style="font-size:42px">🌿</div>
+</div>
+
+<div class="card">
+<div class="number">BEWEISSTÜCK E</div>
+<h3>Politische Großwetterlage</h3>
+<p>Es gibt Themen, bei denen die Meinungen auseinandergehen. Und dann gibt es Themen, bei denen man sich lieber erst einmal einen Kaffee holt, bevor die Diskussion beginnt.</p>
+<p>Die Personalabteilung empfiehlt: Liebe, Respekt und ein gewisses Maß an Diskussionsfähigkeit sind wichtiger als jede politische Parteizugehörigkeit.</p>
+<div style="font-size:40px">☕ 🗳️</div>
+</div>
+
+<div class="card">
+<div class="number">BEWEISSTÜCK F</div>
+<h3>Die Nippel-Kommission</h3>
+<p>Es existieren gewisse persönliche Vorlieben, die hier aus Gründen der Seriosität nicht weiter ausgeführt werden.</p>
+<p>Die Geschäftsleitung weiß Bescheid. Die Personalabteilung schweigt.</p>
+<div style="font-size:38px">🕵️</div>
+<p class="small">AKTE VERSCHLOSSEN. SCHLÜSSEL VERLOREN.</p>
+</div>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="eyebrow">04 / Arbeitsrechtliche Angelegenheit</div>
+<h2>Der Mann als unbezahlte Fachkraft.</h2>
+<p>Es ist bekannt, dass die Geschäftsleitung gelegentlich handwerkliche Dienstleistungen in Ihrer Wohnung erbringen muss.</p>
+<div class="card">
+<p>01 — Möbel aufbauen, die angeblich nur fünf Minuten brauchen.</p>
+<p>02 — Dinge reparieren, die vorher noch funktioniert haben.</p>
+<p>03 — Schwere Sachen tragen, weil die Geschäftsleitung natürlich stark ist.</p>
+<p>04 — Anweisungen entgegennehmen, die mit „Kannst du mal kurz ...“ beginnen.</p>
+<p>05 — Am Ende feststellen, dass noch etwas fehlt.</p>
+</div>
+<p style="font-size:30px">Die Bezahlung erfolgt in Küssen, Essen und gelegentlicher Anerkennung.</p>
+
+<!-- BILD 2: TÜTEN-FOTO -->
+<img src="bilder/tuten-foto.jpeg" style="width:100%;height:auto;display:block;" alt="Beweismaterial">
+<p class="small">Facharbeiterqualifikation: fragwürdig. Einsatzbereitschaft: überraschend hoch.</p>
+</section>
+
+<section class="dark">
+<div class="wrap section">
+<div class="eyebrow">05 / Langfristige Unternehmensplanung</div>
+<h2>Was die Zukunft bringen könnte.</h2>
+<div class="dog">🐶</div>
+<h3 style="text-align:center">Zwei Menschen. Zwei Cocker Spaniel.</h3>
+<p>Bald bekommen wir beide einen Cocker Spaniel. Das bedeutet: doppelt so viele Haare, doppelt so viel Chaos und vermutlich doppelt so viele Diskussionen darüber, wer mit dem Hund rausgeht.</p>
+<p>Wir könnten uns vorstellen, irgendwann gemeinsam eine kleine Familie zu gründen. Vielleicht mit einem Kind, zwei Hunden und einem Zuhause, in dem sich die Trauermücken weiterhin Hausverbot verdienen.</p>
+<p>Kein Zeitdruck, kein Masterplan und keine Excel-Tabelle für die nächsten 20 Jahre. Einfach irgendwann zusammen etwas Schönes aufbauen.</p>
+
+<!-- BILD 3: FLASCHEN-FOTO -->
+<img class="photo landscape" src="bilder/flaschen-foto.jpeg" alt="Privatarchiv">
+</div>
+</section>
+
+<section class="wrap section">
+<div class="eyebrow">06 / Die Eignungsprüfung</div>
+<h2>Sie müssen jetzt für sich wissen:</h2>
+<p>Sind Sie bereit, sich auf diesen Mann einzulassen? Bitte prüfen Sie folgende Eigenschaften.</p>
+
+<div class="card"><span class="number">01</span><p>☐ Er würde Ihnen sogar das letzte Schoko-Mango-Stück überlassen. Nach kurzer innerer Trauer.</p></div>
+<div class="card"><span class="number">02</span><p>☐ Er führt mit Ihnen einen erbitterten Krieg gegen Trauermücken und kennt keine Gnade.</p></div>
+<div class="card"><span class="number">03</span><p>☐ Er findet Sie auch ohne Make-up, Gucci und perfekt sitzende Haare wunderschön.</p></div>
+<div class="card"><span class="number">04</span><p>☐ Er akzeptiert, dass ein kurzer Besuch in einem Beauty-Shop grundsätzlich mindestens zwei Stunden dauert.</p></div>
+<div class="card"><span class="number">05</span><p>☐ Er ist bereit, regelmäßig als persönlicher Hausmeister zu arbeiten. Ohne Tarifvertrag.</p></div>
+<div class="card"><span class="number">06</span><p>☐ Er kann mit Ihnen lachen, auch wenn die Situation eigentlich komplett bescheuert ist.</p></div>
+<div class="card"><span class="number">07</span><p>☐ Er würde mit Ihnen irgendwann ein Kind großziehen und zwei Cocker Spaniel vor dem völligen Durchdrehen bewahren.</p></div>
+<div class="card"><span class="number">08</span><p>☐ Er weiß, dass Ihre Schoko-Mango-Ecken nicht zur freien Entnahme bestimmt sind.</p></div>
+
+<!-- BILD 4: CLOSE-UP -->
+<img class="photo portrait" src="bilder/close-up.jpeg" alt="Der Mann hinter der Bewerbung">
+<p class="small">Letzte Referenzaufnahme. Blickkontakt wird dringend empfohlen.</p>
+</section>
+
+<section class="dark">
+<div class="wrap section">
+<div class="eyebrow">07 / Persönliche Korrespondenz</div>
+<h2>Jetzt mal ohne Quatsch.</h2>
+<p>Bis hierhin war alles schön bescheuert. Aber jetzt gibt es noch etwas, das ich dir wirklich sagen möchte.</p>
+
+<div style="border-left:2px solid #d2b579;padding-left:22px;margin:35px 0">
+<p style="font-size:19px;font-style:italic">
+Ich weiß gar nicht, wie ich anfangen soll. Eigentlich wollte ich nur eine lustige Webseite machen, aber wenn ich ehrlich bin, steckt dahinter etwas ziemlich Einfaches: Ich verbringe unglaublich gerne Zeit mit dir. Du machst meinen Alltag schöner, lustiger und manchmal auch deutlich verrückter. Und genau das möchte ich nicht mehr missen. Ich würde gerne herausfinden, was aus uns werden kann. Nicht perfekt, nicht kitschig, sondern einfach wir.
+</p>
+</div>
+<p class="small">Du kannst den Beispieltext oben im HTML einfach durch deine eigenen Worte ersetzen.</p>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="stamp">OFFIZIELLES FORMULAR</div>
+<div class="eyebrow" style="margin-top:40px">08 / Die finale Entscheidung</div>
+<h2>Frau Hühn,<br>eine letzte Frage.</h2>
+<p>Nach intensiver Prüfung aller Beweisstücke, persönlichen Referenzen und der potenziellen Cocker-Spaniel-Situation kommen wir zu folgendem Ergebnis:</p>
+<p style="font-size:34px">Möchten Sie mit mir zusammen sein?</p>
+<div class="eyebrow">BITTE WÄHLEN SIE IHRE ANTWORT</div>
+
+<div id="answers">
+<button class="choice" data-answer="Ja, was für eine Frage">01 — Ja, was für eine Frage.</button>
+<button class="choice" data-answer="Er ist zwar bisschen behindert aber warum nicht">02 — Er ist zwar bisschen behindert, aber warum nicht.</button>
+<button class="choice" data-answer="Man nimmt was man kriegt">03 — Man nimmt, was man kriegt.</button>
+<button class="choice" data-answer="Kack mir einer auf den Bauchnabel, Ja!">04 — Kack mir einer auf den Bauchnabel, JA!</button>
+</div>
+
+<div id="confirmation" hidden>
+<div class="eyebrow">LETZTE SICHERHEITSABFRAGE</div>
+<h3>Sind Sie sich wirklich sicher?</h3>
+<p>Diese Entscheidung kann zu gemeinsamen Urlauben, Hundehaufen, Schoko-Mango-Engpässen und lebenslangen Handwerkerdiensten führen.</p>
+<label>
+<input type="checkbox" id="confirm">
+<span>Ja, ich bestätige diese höchst fragwürdige, aber freiwillige Entscheidung.</span>
+</label>
+<button class="goldbtn" id="submit" style="margin-top:25px">ABSCHICKEN & VERTRAG ABSCHLIESSEN →</button>
+</div>
+<p class="small" id="message"></p>
+<div class="divider">HÜHN™ · LOVE IS A BUSINESS</div>
+</section>
+
+<div id="celebration" hidden>
+<div style="max-width:580px">
+<div style="font-size:70px">🏆 🐶 🥭</div>
+<div class="eyebrow">ERGEBNIS DER PERSONALABTEILUNG</div>
+<h2>HERZLICHEN<br>GLÜCKWUNSCH,<br><span class="gold">LIEBE FRAU HÜHN!</span></h2>
+<p style="font-size:21px;line-height:1.7">Sie haben gewonnen und sind mit so einer geilen Sau ab jetzt offiziell zusammen!!</p>
+<p>Wir gratulieren zu dieser äußerst fragwürdigen, aber absolut fantastischen Entscheidung.</p>
+<div style="font-size:50px;margin:30px">🥂 💍 🐕 ✨</div>
+<div class="tag">BEZIEHUNGSSTATUS: OFFIZIELL</div>
+<p class="small" style="margin-top:30px;color:#ddd">Die Geschäftsleitung übernimmt keine Haftung für zukünftige Schoko-Mango-Engpässe.</p>
+</div>
+</div>
+
+<script>
+const EMAIL = "DEINE-EMAIL@BEISPIEL.DE";
+let selectedAnswer = "";
+
+const buttons = document.querySelectorAll(".choice");
+const confirmation = document.getElementById("confirmation");
+
+buttons.forEach(button => {
+button.addEventListener("click", () => {
+selectedAnswer = button.dataset.answer;
+buttons.forEach(b => b.classList.remove("selected"));
+button.classList.add("selected");
+confirmation.hidden = false;
+document.getElementById("confirm").checked = false;
+confirmation.scrollIntoView({behavior:"smooth",block:"center"});
+});
+});
+
+function confetti() {
+const colors = ["#c6a76b","#eee7d7","#ffffff","#9d8253","#b8b2a5"];
+for(let i=0;i<130;i++){
+const piece=document.createElement("div");
+piece.className="confetti";
+piece.style.left=Math.random()*100+"vw";
+piece.style.background=colors[i%colors.length];
+piece.style.animationDelay=Math.random()*2+"s";
+document.body.appendChild(piece);
+setTimeout(()=>piece.remove(),6000);
+}
+}
+
+document.getElementById("submit").addEventListener("click",()=>{
+const confirmed=document.getElementById("confirm").checked;
+const message=document.getElementById("message");
+
+if(!selectedAnswer){
+message.textContent="Bitte erst eine Antwort auswählen.";
+return;
+}
+if(!confirmed){
+message.textContent="Bitte die Entscheidung noch bestätigen.";
+return;
+}
+
+document.getElementById("celebration").hidden=false;
+confetti();
+
+const subject=encodeURIComponent("OFFIZIELLER BESCHLUSS: Frau Hühn sagt JA!");
+const body=encodeURIComponent(
+"DIE ENTSCHEIDUNG IST GEFALLEN!\n\n"+
+"Antwort von Frau Hühn:\n"+selectedAnswer+
+"\n\nBeziehungsstatus: OFFIZIELL\n\n"+
+"Die Geschäftsleitung gratuliert!"
+);
+
+if(EMAIL!=="daniel-ruemmler@web.de" && EMAIL.includes("@")){
+setTimeout(()=>{
+window.location.href="mailto:"+EMAIL+
+"?subject="+subject+"&body="+body;
+},1200);
+}else{
+setTimeout(()=>{
+alert("Die Feier läuft! Bitte trage noch deine E-Mail-Adresse im Code ein.");
+},1000);
+}
+});
+</script>
+
+</body>
+</html>
