@@ -37,8 +37,6 @@ p{font-size:16px;line-height:1.85}
 .photo{width:100%;display:block;object-fit:cover;background:#ddd8cd;border:1px solid var(--line);margin:25px 0 8px}
 .portrait{aspect-ratio:4/5}
 .landscape{aspect-ratio:16/9}
-.video-box{background:#24231f;padding:24px;color:white;text-align:center}
-video{width:100%;max-height:430px;background:#111}
 .choice{display:block;width:100%;padding:19px;margin:9px 0;text-align:left;color:var(--ink);background:var(--paper);border:1px solid var(--line);cursor:pointer;font:14px/1.5 Arial}
 .choice:hover,.choice.selected{background:var(--dark);color:white}
 .goldbtn{display:block;width:100%;padding:18px;background:#92703a;color:white;border:0;cursor:pointer;font:700 11px Arial;letter-spacing:2px}
@@ -80,28 +78,13 @@ video{width:100%;max-height:430px;background:#111}
 <p>Liebe Frau Hühn, während Sie gerade vermutlich durch New York spazieren, Gucci-Schaufenster begutachten oder versuchen, einen Kaffee für weniger als 14 Dollar zu finden, sitze ich hier.</p>
 <p style="font-size:30px">Und stelle mir eine einzige Frage: Was, wenn wir aus dieser ganzen Sache einfach etwas <span class="gold">Offizielles</span> machen?</p>
 
-<!-- BILD 1: DEIN BEWERBUNGSFOTO -->
 <img class="photo portrait" src="bilder/bewerbungsfoto.jpeg" alt="Bewerbungsfoto">
 <p class="small">Bewerbungsfoto · Lächeln möglicherweise irreführend.</p>
 </div>
 </section>
 
 <section class="wrap section">
-<div class="eyebrow">02 / Audiovisuelle Beweisführung</div>
-<h2>Bitte starten Sie<br>die Präsentation.</h2>
-<p>Die Geschäftsleitung hat eine persönliche Videobotschaft vorbereitet. Das Anschauen ist verpflichtend. Das Lachen erwünscht.</p>
-<div class="video-box">
-<div class="eyebrow">PERSONAL MESSAGE · PLAYBACK</div>
-<video controls playsinline preload="metadata">
-<source src="video/frau-huehn.MP4" type="video/mp4">
-Dein Browser unterstützt dieses Video nicht.
-</video>
-<p class="small" style="color:#ddd">Eine persönliche Nachricht aus der Heimat. Direkt ins Herz. Oder zumindest aufs Handy.</p>
-</div>
-</section>
-
-<section class="wrap section">
-<div class="eyebrow">03 / PRIVATE ARCHIVE</div>
+<div class="eyebrow">02 / PRIVATE ARCHIVE</div>
 <h2>Paar.<br><i>Leider dokumentiert.</i></h2>
 <p>Die Beweislage ist eindeutig. Wir haben offenbar ziemlich viel Zeit miteinander verbracht. Und erstaunlicherweise sieht das meistens ziemlich gut aus.</p>
 
@@ -163,7 +146,7 @@ Dein Browser unterstützt dieses Video nicht.
 <div class="number">BEWEISSTÜCK E</div>
 <h3>Politische Großwetterlage</h3>
 <p>Es gibt Themen, bei denen die Meinungen auseinandergehen. Und dann gibt es Themen, bei denen man sich einig ist, wo man sein Kreuz setzt.</p>
-<p>Die Personalabteilung ist sich einig: Auch ohne hellblauer Tapete und verbotenen Ausdrücken, wie n****r ist der Standpunkt klar und wird ausgelebt.</p>
+<p>Die Personalabteilung ist sich einig: Auch ohne hellblaue Tapete und verbotene Ausdrücke ist der Standpunkt klar und wird ausgelebt.</p>
 <div style="font-size:40px">🗳️ 🔵</div>
 </div>
 
@@ -191,7 +174,6 @@ Dein Browser unterstützt dieses Video nicht.
 </div>
 <p style="font-size:30px">Die Bezahlung erfolgt in Küssen, Essen und gelegentlicher Anerkennung.</p>
 
-<!-- BILD 2: TÜTEN-FOTO -->
 <img src="bilder/tuten-foto.jpeg" style="width:100%;height:auto;display:block;" alt="Beweismaterial">
 <p class="small">Facharbeiterqualifikation: fragwürdig. Einsatzbereitschaft: überraschend hoch.</p>
 </section>
@@ -206,15 +188,14 @@ Dein Browser unterstützt dieses Video nicht.
 <p>Wir könnten uns vorstellen, irgendwann gemeinsam eine kleine Familie zu gründen. Vielleicht mit einem Kind, Bonnie und einem Zuhause, in dem sich die Trauermücken weiterhin Hausverbot verdienen.</p>
 <p>Kein Zeitdruck, kein Masterplan und keine Excel-Tabelle für die nächsten 20 Jahre. Einfach zusammen etwas Schönes aufbauen.</p>
 
-<!-- BILD 3: FLASCHEN-FOTO -->
 <img class="photo portrait" src="bilder/bonnie.jpeg" alt="Privatarchiv">
 </div>
 </section>
 
 <section class="wrap section">
 <div class="eyebrow">06 / Die Eignungsprüfung</div>
-<h2>Wenn ein Mann.. Sie müssen jetzt für sich wissen:</h2>
-<p>Sind Sie bereit, sich auf diesen Mann einzulassen? Bitte prüfen Sie folgende Eigenschaften.</p>
+<h2>Ist dieser Mann der Richtige?</h2>
+<p>Bitte prüfen Sie die folgenden Eigenschaften und entscheiden Sie selbst, ob sich eine gemeinsame Zukunft mit diesem Exemplar verantworten lässt.</p>
 
 <div class="card"><span class="number">01</span><p>☐ Er würde Ihnen sogar das letzte Schoko-Mango-Stück überlassen. Nach kurzer innerer Trauer.</p></div>
 <div class="card"><span class="number">02</span><p>☐ Er führt mit Ihnen einen erbitterten Krieg gegen Trauermücken und kennt keine Gnade.</p></div>
@@ -223,9 +204,8 @@ Dein Browser unterstützt dieses Video nicht.
 <div class="card"><span class="number">05</span><p>☐ Er ist bereit, regelmäßig als persönlicher Hausmeister zu arbeiten. Ohne Tarifvertrag.</p></div>
 <div class="card"><span class="number">06</span><p>☐ Er kann mit Ihnen lachen, auch wenn die Situation eigentlich komplett bescheuert ist.</p></div>
 <div class="card"><span class="number">07</span><p>☐ Er würde mit Ihnen irgendwann ein Kind großziehen und einen Cocker Spaniel vor dem völligen Durchdrehen bewahren.</p></div>
-<div class="card"><span class="number">08</span><p>☐ Er weiß, dass Ihre Essgewohnheiten mit einem afrikanischen Kind vergleichbar sind, aber möchte eine gute Küche einführen.</p></div>
+<div class="card"><span class="number">08</span><p>☐ Er weiß, dass Ihre Essgewohnheiten mit denen eines afrikanischen Kindes vergleichbar sind, möchte aber trotzdem eine gute Küche einführen.</p></div>
 
-<!-- BILD 4: CLOSE-UP -->
 <img class="photo portrait" src="bilder/close-up.jpeg" alt="Der Mann hinter der Bewerbung">
 <p class="small">Letzte Referenzaufnahme. Blickkontakt wird dringend empfohlen.</p>
 </section>
